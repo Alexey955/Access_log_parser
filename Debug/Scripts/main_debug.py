@@ -4,7 +4,8 @@ from debug_03_get_uniq_req import get_uniq_req
 from parser_02 import parse_access_log_02
 import os
 #from influx_debug_02 import send_to_influx
-from influx_debug_batch_02 import send_to_influx_batch
+#from influx_debug_batch_02 import send_to_influx_batch
+from influx_debug_batch import send_to_influx_batch
 from datetime import datetime
 
 """
