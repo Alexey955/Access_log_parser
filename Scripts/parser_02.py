@@ -14,7 +14,7 @@ def parse_access_log_02(input_filename, output_filename, json_file):
             if match_01:
                 time_str, method, request, status = match_01.groups()
 
-                if int(status) >= 400: continue
+                #if int(status) >= 400: continue
                 
                 found_match = False
                 for expression in expressions:

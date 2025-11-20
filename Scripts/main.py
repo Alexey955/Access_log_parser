@@ -13,7 +13,7 @@ try: os.remove(output_filename_01)
 except FileNotFoundError: pass
 
 parse_access_log_01(input_filename_01, output_filename_01)
-"""
+
 
 """
 #02. Исключаем лишние запросы
@@ -25,7 +25,7 @@ try: os.remove(output_filename_02)
 except FileNotFoundError: pass
     
 parse_access_log_02(input_filename_02, output_filename_02, json_file_02)
-"""
+
 
 
 
@@ -35,12 +35,13 @@ output_filename_03_01 = "C:/Users/a.vasiliev/VasilevAA/Utils/01. Parser access l
 output_filename_03_02 = "C:/Users/a.vasiliev/VasilevAA/Utils/01. Parser access logs/Results/result_03_02.txt"
 json_file_03 = "C:/Users/a.vasiliev/VasilevAA/Utils/01. Parser access logs/Configs/parser_03.json"
 
-
+"""
 try: os.remove(output_filename_03_01)
 except FileNotFoundError: pass
 
 try: os.remove(output_filename_03_02)
 except FileNotFoundError: pass
+"""
 
 parse_access_log_03(input_filename_03, output_filename_03_01, output_filename_03_02, json_file_03)
 

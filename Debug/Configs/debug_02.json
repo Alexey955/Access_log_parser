@@ -1,22 +1,30 @@
 [
     [
-        "^/api/v2/admin/privileges",
-        "/api/v2/admin/privileges"
+        "^/assets/sidemenu/[0-9.]+/[\\w\\-.]+$",
+        "/assets/sidemenu/{version}/{file}"
     ],
     [
-        "^/org/[\\w\\-.]+/privileges$",
-        "/org/{owner}/privileges"
+        "^/[\\w\\-.]+/[\\w\\-.]+/media/branch/[\\w\\-.]+/.*?",
+        "/{owner}/{repo}/media/branch/{branch}/{filepath}"
     ],
     [
-        "^/org/[\\w\\-.]+/privileges/user$",
-        "/org/{owner}/privileges/user"
+        "^/[\\w\\-.]+/[\\w\\-.]+/src/commit/[0-9a-z]+$",
+        "/{owner}/{repo}/src/commit/{guid}"
     ],
     [
-        "^/org/[\\w\\-.]+/privileges/grant",
-        "/org/{owner}/privileges/grant"
+        "^/[\\w\\-.]+/[\\w\\-.]+/src/tag",
+        "/{owner}/{repo}/src/tag"
     ],
     [
-        "^/org/[\\w\\-.]+/privileges/revoke",
-        "/org/{owner}/privileges/revoke"
+        "^/api/v3/repos/[\\w\\-.]+/[\\w\\-.]+/[\\w\\-.]+/review_settings\\?",
+        "/api/v3/repos/{tenant}/{project}/{repo}/review_settings"
+    ],
+    [
+        "^/api/v1/orgs\\?",
+        "/api/v1/orgs"
+    ],
+    [
+        "^/api/v1/repos/[\\w\\-.]+/[\\w\\-.]+/git/trees/[0-9a-z]+",
+        "/api/v1/repos/{owner}/{repo}/git/trees/{sha}"
     ]
 ]
